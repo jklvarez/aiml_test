@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# JC_Coursera
+*.h5
+*.pkl
+*.csv
+*.json
